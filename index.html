@@ -1,0 +1,313 @@
+ <!DOCTYPE html>
+  <html lang="ru">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Админы и Правила Флуда</title>
+      <style>
+          :root {
+              --bg-color: #121212;
+              --card-bg: #1e1e1e;
+              --text-main: #ffffff;
+              --text-muted: #a0a0a0;
+              --accent: #007bff;
+              --border: #333;
+              --rules-bg: #1a1a1a;
+          }
+
+          body {
+              font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+              background-color: var(--bg-color);
+              color: var(--text-main);
+              margin: 0;
+              padding: 40px 20px;
+              display: flex;
+              justify-content: center;
+              line-height: 1.6;
+          }
+
+          .container {
+              max-width: 900px;
+              width: 100%;
+          }
+
+          h1 {
+              text-align: center;
+              font-size: 2.8rem;
+              margin-bottom: 10px;
+              font-weight: 800;
+          }
+
+          .subtitle {
+              text-align: center;
+              color: var(--text-muted);
+              margin-bottom: 50px;
+          }
+
+          /* Секция админов */
+          .admin-grid {
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+              gap: 20px;
+              margin-bottom: 80px;
+          }
+
+          .admin-card {
+              background: var(--card-bg);
+              padding: 25px;
+              border-radius: 16px;
+              border: 1px solid var(--border);
+              text-decoration: none;
+              color: inherit;
+              transition: all 0.3s ease;
+          }
+
+          .admin-card:hover {
+              transform: translateY(-5px);
+              border-color: var(--accent);
+              box-shadow: 0 10px 30px rgba(0, 123, 255, 0.2);
+          }
+
+          .admin-name {
+              font-size: 1.4rem;
+              font-weight: bold;
+              margin-bottom: 10px;
+              color: var(--accent);
+              display: block;
+          }
+
+          .role-description {
+              font-size: 0.95rem;
+              color: var(--text-muted);
+          }
+
+          /* Секция правил */
+          .rules-section {
+              background: var(--rules-bg);
+              padding: 40px;
+              border-radius: 20px;
+              border: 1px solid var(--border);
+          }
+
+          .rules-header {
+              border-bottom: 2px solid var(--accent);
+              padding-bottom: 15px;
+              margin-bottom: 30px;
+              text-align: center;
+          }
+
+          .rules-header h2 {
+              margin: 0;
+              font-size: 2rem;
+          }
+
+          .rules-intro {
+              text-align: center;
+              margin-bottom: 30px;
+              color: var(--text-muted);
+          }
+
+          .rule-item {
+              margin-bottom: 25px;
+              padding-bottom: 15px;
+              border-bottom: 1px solid #2a2a2a;
+          }
+
+          .rule-item:last-child {
+              border-bottom: none;
+          }
+
+          .rule-title {
+              font-size: 1.1rem;
+              font-weight: bold;
+              color: var(--accent);
+              display: block;
+              margin-bottom: 8px;
+          }
+
+          .rule-content {
+              font-size: 0.95rem;
+              color: var(--text-main);
+          }
+
+          .warning-note {
+              color: #ff4444;
+              font-weight: bold;
+              font-size: 0.85rem;
+              margin-top: 5px;
+              display: block;
+          }
+
+          .neutral-box {
+              background: rgba(255, 255, 255, 0.05);
+              padding: 15px;
+              border-radius: 10px;
+              margin-top: 10px;
+          }
+
+          @media (max-width: 600px) {
+              h1 { font-size: 2rem; }
+              .rules-section { padding: 20px; }
+          }
+      </style>
+  </head>
+  <body>
+
+      <div class="container">
+          <header>
+              <h1>Админы Флуда 🤩</h1>
+              <p class="subtitle">Нажмите на карточку админа, чтобы перейти в личные сообщения</p>
+          </header>
+
+          <div class="admin-grid">
+              <a href="https://t.me/rikyla777" target="_blank" class="admin-card">
+                  <span class="admin-name">Алёша</span>
+                  <div class="role-description">Обязанности: Всё что касается флуда.</div>
+              </a>
+
+              <a href="https://t.me/hakovka" target="_blank" class="admin-card">
+                  <span class="admin-name">Одетта</span>
+                  <div class="role-description">Обязанности: Всё что касается флуда.</div>
+              </a>
+
+              <a href="https://t.me/qwil11t" target="_blank" class="admin-card">
+                  <span class="admin-name">Мика</span>
+                  <div class="role-description">Слежка за чатом, вливать нью в коллектив, выдавать наказания,
+  поддерживать активность в чате.</div>
+              </a>
+
+              <a href="https://t.me/VelikayMavuika" target="_blank" class="admin-card">
+                  <span class="admin-name">Мавуика</span>
+                  <div class="role-description">Слежка за чатом, вливать нью в коллектив, выдавать наказания,
+  поддерживать активность в чате.</div>
+              </a>
+
+              <a href="https://t.me/Polinallyt" target="_blank" class="admin-card">
+                  <span class="admin-name">Панталоне</span>
+                  <div class="role-description">Вливать нью в коллектив, поддерживать актив в чате, сообщать владельцу
+  или старшему администратору о возможных нарушениях, по возможности слежка за чатом.</div>
+              </a>
+
+              <a href="https://t.me/m_eo02" target="_blank" class="admin-card">
+                  <span class="admin-name">Мона</span>
+                  <div class="role-description">Вливать нью в коллектив, поддерживать актив в чате, сообщать владельцу
+  или старшему администратору о возможных нарушениях, по возможности слежка за чатом.</div>
+              </a>
+          </div>
+
+          <section class="rules-section">
+              <div class="rules-header">
+                  <h2>Правила Флуда</h2>
+              </div>
+
+              <p class="rules-intro">
+                  Ради комфортного общения в нашем флуде, установлены несколько простых, но важных правил.
+                  Просим серьёзно отнестись к ним, придерживаясь их.
+              </p>
+
+              <div class="rule-item">
+                  <span class="rule-title">1.1 РАЗГЛАШЕНИЕ ЛИЧНЫХ ДАННЫХ</span>
+                  <div class="rule-content">
+                      Размещение номеров телефонов, домашнего или рабочего адреса, адресов электронной почты, ссылок на
+  личные аккаунты в социальных сетях (если они не были скинуты самим участником), паспортных данных и т.д.
+  <strong>ЗАПРЕЩЕНО</strong>.
+                      <span class="warning-note">В случае нарушения — варн.</span>
+                  </div>
+              </div>
+
+              <div class="rule-item">
+                  <span class="rule-title">1.2 ЗАПРЕТ НА МАТЕРИАЛЫ 18+ И ШОКИРУЮЩИЙ КОНТЕНТ</span>
+                  <div class="rule-content">
+                      Строго запрещено распространение любых видов материалов, ссылок, бурных обсуждений и шуток,
+  содержащих порнографию, педофилию и любой другой откровенно сексуальный контент. Изображения или описания чрезмерного
+  насилия, жестокости, расчленения и т.д. Контент, пропагандирующий или демонстрирующий суицид, селфхарм или призывающий
+  к ним. Это включает в себя текст, изображения, видео, ссылки и любые другие формы медиа.
+                      <span class="warning-note">В случае нарушения — варн.</span>
+                  </div>
+              </div>
+
+              <div class="rule-item">
+                  <span class="rule-title">1.3 ПОЛИТИКА</span>
+                  <div class="rule-content">
+                      Запрещены прямые оскорбления политиков, намеренное разжигание конфликтов, провокационные
+  политические высказывания.
+                      <span class="warning-note">В случае нарушения — варн.</span>
+                  </div>
+              </div>
+
+              <div class="rule-item">
+                  <span class="rule-title">2.1 ЗАПРЕТ НА ДИСКРИМИНАЦИЮ И ОСКОРБЛЕНИЯ</span>
+                  <div class="rule-content">
+                      Категорически запрещены любые формы оскорблений, унижений и дискриминации. Высказывания или
+  действия, направленные на унижение человека по признакам расы, национальности, пола, возраста, сексуальной ориентации
+  и т.д. Унижение человека из-за ограниченных способностей/спектра запрещено. Принижения за возраст и убеждения «младше
+  — глупее и т.д.» запрещены.
+                      <span class="warning-note">В случае нарушения — варн.</span>
+                  </div>
+              </div>
+
+              <div class="rule-item">
+                  <span class="rule-title">2.2 НЕЙТРАЛЬНЫЕ ВЫСКАЗЫВАНИЯ</span>
+                  <div class="rule-content">
+                      <div class="neutral-box">
+                          В проекте можно делиться своим опытом и переживаниями о ситуации в вашей стране без
+  негативного подтекста. Также разрешены нейтральные шутки без цели спровоцировать или оскорбить кого-либо.
+                      </div>
+                  </div>
+              </div>
+
+              <div class="rule-item">
+                  <span class="rule-title">3.1 СПАМ</span>
+                  <div class="rule-content">
+                      Отправка трёх и более одинаковых стикеров, GIF или текстовых сообщений подряд запрещена. Это
+  касается быстрого повтора одного и того же контента. Сюда же относится спам командами.
+                      <span class="warning-note">В случае нарушения — варн.</span>
+                  </div>
+              </div>
+
+              <div class="rule-item">
+                  <span class="rule-title">3.2 ВХОД ГРУППАМИ</span>
+                  <div class="rule-content">
+                      Часто во флуды заходят компании или друзья. Мы НЕ запрещаем этого, но не стоит приводить во флуд
+  всех своих друзей.
+                      <span class="warning-note">В случае нарушения — варн.</span>
+                  </div>
+              </div>
+
+              <div class="rule-item">
+                  <span class="rule-title">3.3 РЕКЛАМА</span>
+                  <div class="rule-content">
+                      Реклама в нашем чате — <strong>ЗАПРЕЩЕНА</strong>. В любом виде посторонняя реклама запрещена.
+  Если в обсуждении упоминается что-либо — не в счет.
+                      <span class="warning-note">В случае нарушения — варн.</span>
+                  </div>
+              </div>
+
+              <div class="rule-item">
+                  <span class="rule-title">4.1 УВАЖЕНИЕ К АДМИНИСТРАЦИИ</span>
+                  <div class="rule-content">
+                      Уважайте администрацию, а также их решения. Мы хотим сделать флуд комфортнее. Если у вас есть
+  вопросы или претензии к вынесенному решению — обратитесь в лс к администрации, а не разводите конфликт в флуде.
+                  </div>
+              </div>
+
+              <div class="rule-item">
+                  <span class="rule-title">4.2 СМЕНА РОЛИ</span>
+                  <div class="rule-content">
+                      По смене роли обращайтесь к владельцам. Роль можно менять только раз в 2 недели и так же роль
+  можно менять только 3 раза (больше нельзя).
+                  </div>
+              </div>
+
+              <div class="rule-item">
+                  <span class="rule-title">4.3 ВЫХОД ИЗ ФЛУДА</span>
+                  <div class="rule-content">
+                      Если вы выходите из флуда, просим написать роль и отметить владельца, чтобы мы не морались с
+  поиском вашей роли.
+                  </div>
+              </div>
+          </section>
+      </div>
+
+  </body>
+  </html>
